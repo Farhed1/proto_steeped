@@ -229,6 +229,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DayManager
   daysList:
   - {fileID: 11400000, guid: 827ce1769db8f9c428dc4314ec9c63b1, type: 2}
+  - {fileID: 11400000, guid: 879c5ede4adf38145971842292c8f300, type: 2}
   _directionalLight: {fileID: 410087039}
   _dayStartAngle: 0
   _dayEndAngle: 180

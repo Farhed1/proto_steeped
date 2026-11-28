@@ -44,11 +44,6 @@ public class DayManager : MonoBehaviour
 
         if (_lightCoroutine != null) StopCoroutine(_lightCoroutine);
         _lightCoroutine = StartCoroutine(RotateLight(lFromAngle, lToAngle, _timeSunMove));
-
-        if (_clientsServedCount >= _actualDayPnjListCount)
-        {
-            //tout le monde est servi, fin de journée
-        }
     }
 
     private float GetAngleForClient(int pClientCount)
@@ -73,5 +68,11 @@ public class DayManager : MonoBehaviour
         }
 
         _directionalLight.transform.rotation = Quaternion.Euler(pToAngle, _sunYAngle, 0f);
+
+        if (_clientsServedCount >= _actualDayPnjListCount)
+        {
+            _dayIndex++;
+            StartDay();
+        }
     }
 }
